@@ -4,5 +4,5 @@
 The core of the system is the Intel Galileo board, used to virtualize most of the structural components; however Cheetah181 uses also some physical parts like registers and an arithmetic logic unit.
 
 ##Structure
->Due to the hierarchical nature of the system, we will describe its structure with a top-down approach. Let's start with the top view level and then decomposing it into its subparts. 
+Due to the hierarchical nature of the system, we will describe its structure with a top-down approach. Let's start with the top view level and then decomposing it into its subparts. 
 The simplest possible depiction is the following.
