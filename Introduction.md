@@ -1,5 +1,5 @@
 #What is Cheetah181?
-It's a simple example of the Von Neumann computer architecture. It’s an 8 bits instructions based mini calculator, which is able to execute programs in binary language (with a maximum length of 16 instructions) and display the status of each microinstruction through a serial monitor and some LEDs. 
+It's a simple example of the Von Neumann machine: a programmable mini calculator based on 8 bits instructions, which is able to execute programs in binary language (with a maximum length of 16 instructions) and display the status of each microinstruction through a serial monitor and some LEDs. 
 
 The core of the system is the Intel Galileo board, used to virtualize most of the structural components; however Cheetah181 uses also some physical parts like registers and an arithmetic logic unit.
 
