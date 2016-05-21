@@ -5,5 +5,4 @@ Now we start with a short description of the hierarchical organization of the sy
 
 The simplest possible depiction is the following. 
 
-![](http://postimg.org/image/e4hr5n1hd/)
-
+<a href='http://postimg.org/image/e4hr5n1hd/' target='_blank'><img src='http://s32.postimg.org/e4hr5n1hd/Cheetah181_Circuit_Boards_EXPORTED_1.jpg' border='0' alt="Cheetah181 Circuit Boards EXPORTED 1" /></a>
