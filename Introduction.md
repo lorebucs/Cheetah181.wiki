@@ -3,4 +3,4 @@ The core of the system is the Intel Galileo board, used to virtualize most of th
 
 Now we start with a short description of the hierarchical organization of the system, beginning with the top view level and then decomposing it into its subparts.
 
-The simplest possible depiction is the following.
+The simplest possible depiction is the following. ![](http://docdro.id/5nTwzes)
