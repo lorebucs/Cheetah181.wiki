@@ -1,0 +1,2 @@
+Due to the hierarchical nature of the system, we will describe its structure with a top-down approach. Let's start with the top view level and then decomposing it into its subparts. 
+The simplest possible depiction is the following.
