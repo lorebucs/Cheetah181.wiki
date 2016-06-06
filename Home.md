@@ -1,3 +1,5 @@
+<div align="justify">
+
 #What is Cheetah181?
 It's a simple example of the von Neumann machine: a programmable mini calculator able to process binary language based programs and display the execution steps and the generated control signals. 
 
