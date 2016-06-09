@@ -1,7 +1,7 @@
 <div align="justify">
 
 #What is Cheetah181?
-It's a simple example of the von Neumann machine: a programmable mini calculator able to process binary language based programs and display the execution steps and the generated control signals. 
+It's a simple example of the von Neumann machine: a programmable mini calculator able to run binary language based programs and display the execution steps and the generated control signals. 
 
 >_We hope this project will be a good educational way to understand the structure and function of components which make possible electronic computing through their cooperation._
 
