@@ -1,7 +1,7 @@
 <div align="justify">
 
 #What is Cheetah181?
-It's a simple example of the von Neumann machine: a programmable mini calculator able to run binary language based programs stored in a microSD card and display the execution steps on a serial monitor and some LEDs. 
+It's a simple example of the von Neumann machine: a **programmable mini calculator** able to run binary language based programs stored in a microSD card, and display the execution steps on a serial monitor and some LEDs. 
 
 >_We hope this project can be a good educational way to understand the structure and function of components which make possible electronic computing through their cooperation._
 
