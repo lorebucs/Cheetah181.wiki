@@ -3,7 +3,7 @@
 #What is Cheetah181?
 It's a simple example of the von Neumann machine: a **programmable mini calculator** able to run binary language programs from a microSD card, and to display the execution steps, the dynamic status of each component and the generated control signals through a serial monitor and some LEDs. 
 
-The core of the project is the Galileo board by Intel, combining the virtualization of some structural components through the board loaded software, with the integration of some TTL ICs, like registers and an arithmetic and logic unit.
+The core of the project is the Galileo board by Intel, combining the virtualization of some of the structural components through the board loaded software, with the integration of some TTL ICs, like registers and an arithmetic and logic unit.
 
 >_We hope this project might be a good way to understand the cooperation of components which make possible electronic computing._
 
