@@ -7,4 +7,4 @@ The core of the project is the Galileo board by Intel, combining the virtualizat
 
 >_We hope this project might be a good way to understand the structure and the function of components making possible electronic computing._
 
-<a href='http://postimg.org/image/azxiq50nv/full/' target='_blank'><img src='http://s33.postimg.org/n1swka9wf/Schermata_2016_05_29_alle_02_41_53.png' border='0' alt="Schermata 2016 05 29 alle 02 41 53" /></a><br /><a target='_blank' href='http://postimage.org/index.php?lang=italian'></a><br /><br />
+<img src='http://s33.postimg.org/n1swka9wf/Schermata_2016_05_29_alle_02_41_53.png' border='0' ></a>
