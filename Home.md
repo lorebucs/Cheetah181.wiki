@@ -3,7 +3,7 @@
 
 <div align="justify">
 
-##What is Cheetah181?
+##1.1 What is Cheetah181?
 It's a simple example of the von Neumann machine: a **programmable mini calculator** able to run binary language programs from a microSD card, and to display the execution steps, the dynamic status of each component and the generated control signals through a serial monitor and some LEDs. 
 
 The core of the project is the Galileo board by Intel, combining the virtualization of some of the structural components, implemented through the board loadable software, with the integration of some DIP ICs, like registers and an arithmetic and logic unit.
