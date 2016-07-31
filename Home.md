@@ -20,6 +20,7 @@ The core of the project is the Galileo board by Intel, combining the virtualizat
 
 The wiki is organized as follows.
 
+1. **Introduction:** we understood each other.
 2. **Structure:** it's a complete theoretical description of the entire system and its functioning, which
 lies outside from its implementation.
 3. **Blue blocks:** it shows the implementation of the physical components.
