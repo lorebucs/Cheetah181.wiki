@@ -14,11 +14,9 @@ The wiki is organized as follows.
 
 * **Structure:** it's a complete theoretical description of the entire system and its functioning, which
 lies outside from its implementation.
-
 * **Blue blocks:** it shows the implementation of the physical components.
-
 * **Green blocks:** it's the implementation of the virtual part.
-
 * **Let it run:** it's a tutorial to use the Cheetah181.
+* **Suggestions:** it's an invitation to extend the project.
 
 >_We hope this project might be a good way to understand the structure and the function of components making possible electronic computing._
