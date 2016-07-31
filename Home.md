@@ -20,11 +20,11 @@ The core of the project is the Galileo board by Intel, combining the virtualizat
 
 The wiki is organized as follows.
 
-* **Structure:** it's a complete theoretical description of the entire system and its functioning, which
+2- **Structure:** it's a complete theoretical description of the entire system and its functioning, which
 lies outside from its implementation.
-* **Blue blocks:** it shows the implementation of the physical components.
-* **Green blocks:** it's the implementation of the virtual part.
-* **Let it run:** it's a tutorial to use the Cheetah181.
-* **Suggestions:** it's an invitation to extend the project.
+3- **Blue blocks:** it shows the implementation of the physical components.
+4- **Green blocks:** it's the implementation of the virtual part.
+5- **Let it run:** it's a tutorial to use the Cheetah181.
+6- **Suggestions:** it's an invitation to extend the project.
 
 >_We hope this project might be a good way to understand the structure and the function of components making possible electronic computing._
