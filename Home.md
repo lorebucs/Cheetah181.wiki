@@ -21,4 +21,4 @@ lies outside from its implementation.
 
 * **Let it run:** it's a tutorial to use the Cheetah181.
 
->_We hope this project might be a good way to understand the structure and the function of components making possible electronic computing, or just fun!_
+>_We hope this project might be a good way to understand the structure and the function of components making possible electronic computing._
