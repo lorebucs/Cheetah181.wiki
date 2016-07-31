@@ -8,4 +8,17 @@ Cheetah181 is a simple example of the von Neumann machine: a **programmable mini
 
 The core of the project is the Galileo board by Intel, combining the virtualization of some of the structural components, implemented through the board loadable software, with the integration of some DIP ICs mounted on a breadboard, like registers and an arithmetic and logic unit.
 
+##1.2 Reading key
+
+This article is organized as follows.
+
+* **Structure:** it's a complete theoretical description of the entire system and its functioning which
+lies outside from its implementation.
+
+* **Blue blocks:** it explains how the physical part of the system has been realized.
+
+* **Green blocks:** it explains how the virtual part of the system has been realized.
+
+* **Let it run:** it's a tutorial to use the Cheetah181.
+
 >_We hope this project might be a good way to understand the structure and the function of components making possible electronic computing, or just fun!_
